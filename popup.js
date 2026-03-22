@@ -1,1 +1,1 @@
-document.getElementById('myButton').addEventListener('click', () => { alert('Button clicked!'); });
+document.addEventListener('DOMContentLoaded', function() { console.log('Popup loaded'); });
